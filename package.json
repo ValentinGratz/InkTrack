@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@capacitor/android": "^8.5.2",
-    "@capacitor/cli": "^8.5.2",
+    "@capacitor/cli": "^8.7.2",
     "@capacitor/core": "^8.5.2",
     "@supabase/supabase-js": "^2.57.4",
     "lucide-react": "^0.446.0",
